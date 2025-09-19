@@ -2,6 +2,7 @@ import RegisterForm from '@/components/auth/register-form';
 import Container from '@/components/ui/container';
 import { authOption } from '@/libs/next-auth';
 import { getServerSession } from 'next-auth';
+import Link from 'next/link';
 import { redirect } from 'next/navigation';
 
 const Register = async () => {
@@ -13,6 +14,13 @@ const Register = async () => {
     <div className='mt-20'>
       <Container>
         <RegisterForm />
+        <div className='mt-8'>
+          <Link href={'/login'} className='hover:text-blue-600'>
+            <p className='text-center'>
+              ثبت نام کرده اید؟ برای ورود کلیک کنید{' '}
+            </p>
+          </Link>
+        </div>
       </Container>
     </div>
   );
