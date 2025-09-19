@@ -1,16 +1,18 @@
 'use client';
 
 import { useFormStatus } from 'react-dom';
-
-const SubmitButton = () => {
+type SubmitButtonProps = {
+  buttonText?: string;
+};
+const SubmitButton = ({ buttonText = 'ثبت' }: SubmitButtonProps) => {
   const { pending } = useFormStatus();
   return (
     <button
       type='submit'
       disabled={pending}
-      className='rounded-md bg-black px-7 py-2 text-white hover:bg-gray-800 disabled:bg-gray-400'
+      className='cursor-pointer rounded-md bg-black px-7 py-2 text-white hover:bg-gray-800 disabled:bg-gray-400'
     >
-      ثبت
+      {buttonText}
     </button>
   );
 };
