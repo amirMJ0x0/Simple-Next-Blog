@@ -4,6 +4,7 @@ import { authOption } from '@/libs/next-auth';
 import UserAvatar from './user-avatar/user-avatar';
 import Logo from './logo';
 import NavbarRoutes from './navbar-routes';
+import NavbarMobileMenu from './navbar-mobile-menu';
 
 const Navbar = async () => {
   const session = await getServerSession(authOption);
@@ -17,7 +18,9 @@ const Navbar = async () => {
           <div className='hidden md:block'>
             <NavbarRoutes session={session} />
           </div>
-          <div></div>
+          <div className='block md:hidden'>
+            <NavbarMobileMenu session={session} />
+          </div>
         </div>
         <div className='flex items-center justify-normal gap-x-6'>
           <UserAvatar session={session} />
