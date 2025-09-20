@@ -1,11 +1,10 @@
 'use client';
 
-import { useFormStatus } from 'react-dom';
 type SubmitButtonProps = {
   buttonText?: string;
+  pending: boolean;
 };
-const SubmitButton = ({ buttonText = 'ثبت' }: SubmitButtonProps) => {
-  const { pending } = useFormStatus();
+const SubmitButton = ({ buttonText = 'ثبت', pending }: SubmitButtonProps) => {
   return (
     <button
       type='submit'

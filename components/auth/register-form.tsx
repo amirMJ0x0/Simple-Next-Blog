@@ -97,7 +97,7 @@ const RegisterForm = () => {
         />
       )}
 
-      <SubmitButton pending={isSubmitting}/>
+      <SubmitButton pending={isSubmitting} />
     </form>
   );
 };
