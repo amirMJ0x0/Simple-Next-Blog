@@ -19,7 +19,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html dir='rtl' lang='fa-IR'>
+    <html dir='rtl' lang='fa-IR' >
       <body className={`${vazir.variable} antialiased`}>
         <Navbar/>
         <div className='flex min-h-dvh flex-col justify-between'>
