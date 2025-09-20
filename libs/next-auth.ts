@@ -36,14 +36,18 @@ export const authOption: NextAuthOptions = {
           },
         });
 
-        if (!user) return null;
+        if (!user || !user.hashedPassword) {
+          throw new Error('Invalid credentials');
+        }
 
-        const isPasswordValid = await compare(
+        const isCorrectPassword = await compare(
           credentials.password,
           user.hashedPassword,
         );
 
-        if (!isPasswordValid) return null;
+        if (!isCorrectPassword) {
+          throw new Error('Invalid credentials');
+        }
 
         return user;
       },
