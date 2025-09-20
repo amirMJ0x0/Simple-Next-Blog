@@ -12,7 +12,7 @@ const SubmitButton = ({ buttonText = 'ثبت' }: SubmitButtonProps) => {
       disabled={pending}
       className='cursor-pointer rounded-md bg-black px-7 py-2 text-white hover:bg-gray-800 disabled:bg-gray-400'
     >
-      {buttonText}
+      {pending ? `در حال ${buttonText}...` : `${buttonText}`}
     </button>
   );
 };
