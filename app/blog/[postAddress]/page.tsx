@@ -9,7 +9,7 @@ type SinglePostProps = {
   };
 };
 const SinglePost = async ({ params }: SinglePostProps) => {
-  const { postAddress } = params;
+  const { postAddress } = await params;
   const post = await prismadb.post.findUnique({
     where: {
       address: decodeURI(postAddress),
