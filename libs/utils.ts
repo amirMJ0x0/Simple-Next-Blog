@@ -5,3 +5,10 @@ import { twMerge } from 'tailwind-merge';
 export const cn = (...inputs: ClassValue[]) => {
   return twMerge(clsx(inputs));
 };
+
+export const getSummaryOfDescriptions = (input: string, numWords: number) => {
+  const words = input.split(' ');
+  const firstWords = words.slice(0, numWords);
+
+  return firstWords.join(' ');
+};
