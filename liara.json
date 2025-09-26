@@ -1,0 +1,6 @@
+{
+    "app": "blog",
+    "next": {
+        "modifyConfig": false
+    }
+}
