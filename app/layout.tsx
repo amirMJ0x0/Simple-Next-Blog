@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { Geist, Geist_Mono, Vazirmatn } from 'next/font/google';
 import './globals.css';
 import Navbar from '@/components/navbar/navbar';
+import Footer from '@/components/footer/footer';
 
 const vazir = Vazirmatn({
   variable: '--font-vazir',
@@ -25,6 +26,7 @@ export default function RootLayout({
         <div className='flex min-h-dvh flex-col justify-between'>
           {children}
         </div>
+        <Footer />
       </body>
     </html>
   );
